@@ -1,0 +1,7 @@
+How to cite
+Erlanger, C. (2026). Haredi education in Israel at the institution level, 2005-2027: an administrative panel dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24570945
+
+איך לצטט
+ארלנגר, ח' (2026). החינוך החרדי בישראל ברמת המוסד, 2005 עד 2027: מאגר נתונים מנהלי [מאגר נתונים]. Zenodo. https://doi.org/10.5281/zenodo.24570945
+
+Concept DOI (always the latest version / תמיד הגרסה האחרונה): https://doi.org/10.5281/zenodo.24570945
