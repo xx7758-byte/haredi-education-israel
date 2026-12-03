@@ -8,19 +8,20 @@ An open dataset covering every educational institution under Haredi (ultra-Ortho
 Researchers, journalists and policy analysts who need an exact figure on Haredi education: how many students, how many schools, under which legal status (exempt, recognised unofficial, state Haredi, unique cultural), in which stream, city and year.
 
 ## Files
-- `institutions_panel.csv`: main file. One row per institution and school year (140,255 rows, 47 variables).
-- `students_by_grade.csv`: students and classes by grade and class type.
-- `teachers.csv`: teaching staff by gender and stage.
-- `budget_hours.csv`, `budget_payments.csv`: budget allocations (from 2014).
+- `institutions_panel.csv` (in `institutions_panel.zip`): main file. One row per institution and school year (140,255 rows, 47 variables).
+- `students_by_grade.csv` (in `students_by_grade.zip`): students and classes by grade and class type.
+- `teachers.csv` (in `teachers_and_budget.zip`): teaching staff by gender and stage.
+- `budget_hours.csv`, `budget_payments.csv` (in `teachers_and_budget.zip`): budget allocations (from 2014).
 - `symbol_changes_schools.csv`: candidate and verified links between institution symbols.
 - `school_gender.csv`: school gender (boys, girls, mixed) from the Ministry institutions registry.
+- `students_by_gender.csv`: number of boys and girls in each school in each year, 2004/05 to 2026/27, from the Ministry Mabat Rachav system.
 - `codebook.xlsx`: variable definitions in English and Hebrew, with value labels.
-- `key_facts.csv`, `key_facts_en.txt`, `key_facts_he.txt`, `key_facts.pdf`: key facts as ready-to-quote sentences.
+- `key_facts.csv`, `key_facts_en.txt`, `key_facts_he.txt`, `key_facts_he.pdf`, `key_facts_en.pdf`: key facts as ready-to-quote sentences.
 - `summary_tables.xlsx`: bilingual summary tables.
 - `time_series.csv`: yearly series from 2004/05 to 2026/27 by level, legal status, stream, gender, district and locality, with counts and shares of schools and of students.
 - `notes_on_breaks.csv`: notes explaining series breaks and unusual changes between years.
-- Charts in English and Hebrew (PNG).
-- `code/`: scripts that reproduce the panel from the source workbooks.
+- `charts.zip`: charts in English and Hebrew (PNG).
+- `code.zip`: scripts that reproduce the panel from the source workbooks.
 
 ## Notes for users
 - Years are indexed by the ending calendar year of the school year (2026 = 2025/26). 2027 is provisional.
@@ -37,13 +38,13 @@ Two researchers can reach different figures on the same question because one cou
 
 ## Limitations
 - The data cover institutions that report to the Ministry of Education.
-- School gender is not part of the main panel. It comes from the current Ministry registry and is supplied as a companion file. For yeshivot ketanot and yeshiva high schools it follows institution type. It is sometimes missing for closed schools: 11.1% of students in 2004/05, 3.2% in 2019/20, 0.1% in 2025/26. Gender-specific key facts are therefore given for 2025/26, and yearly series include an Unknown category.
+- School gender is not part of the main panel and is supplied as a companion file. It comes from the Ministry institutions registry. For schools not in the registry, mostly closed schools, it follows the school's counts of boys and girls in the Mabat Rachav system (95% or more of one gender, otherwise mixed). The number of boys and girls in each school in each year is supplied in `students_by_gender.csv`.
 - Kindergarten counts have a series break in 2015/16.
 - The unique cultural status exists from 2007/08.
 - 2027 is provisional.
 
 ## Source and credit
-Source data: Israel Ministry of Education, institution files from the public information systems Mabat Rachav and Shkifut BaChinuch (infocenter.education.gov.il), retrieved 25 November 2026. Coordinates and school gender: Ministry of Education resources on data.gov.il (2055063b-93e8-4d6a-b2c5-c253d18c0cf6 and 5c5d6bb0-755d-470d-84b6-d7dd3135ba9c). The harmonisation, the symbol links and the stream classification are the author's work.
+Source data: Israel Ministry of Education, institution files from the public information systems Mabat Rachav and Shkifut BaChinuch (infocenter.education.gov.il), retrieved 25 November 2026. Boys and girls in each school: Mabat Rachav, retrieved 3 December 2026. Coordinates and school gender: Ministry of Education resources on data.gov.il (2055063b-93e8-4d6a-b2c5-c253d18c0cf6 and 5c5d6bb0-755d-470d-84b6-d7dd3135ba9c). The harmonisation, the symbol links and the stream classification are the author's work.
 
 ## Licence
 CC BY 4.0.
