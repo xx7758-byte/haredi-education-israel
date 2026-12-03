@@ -1,641 +1,641 @@
 ﻿inst_id,school_gender,school_gender_en,gender_source
-110874,לא ידוע,unknown,unknown
-612762,לא ידוע,unknown,unknown
-142356,לא ידוע,unknown,unknown
+110874,בנות,girls,student_counts
+612762,בנות,girls,student_counts
+142356,בנות,girls,student_counts
 142364,לא ידוע,unknown,unknown
-541292,בנים,boys,institution_type
-514869,לא ידוע,unknown,unknown
-514554,לא ידוע,unknown,unknown
-441873,לא ידוע,unknown,unknown
-112441,לא ידוע,unknown,unknown
-114108,לא ידוע,unknown,unknown
-141465,בנים,boys,institution_type
-113878,לא ידוע,unknown,unknown
-174615,לא ידוע,unknown,unknown
-640920,בנים,boys,institution_type
-416107,לא ידוע,unknown,unknown
-611129,לא ידוע,unknown,unknown
-123026,לא ידוע,unknown,unknown
-124081,לא ידוע,unknown,unknown
-612689,לא ידוע,unknown,unknown
-142026,לא ידוע,unknown,unknown
-166215,לא ידוע,unknown,unknown
-614032,לא ידוע,unknown,unknown
+541292,בנים,boys,student_counts
+514869,בנות,girls,student_counts
+514554,בנים,boys,student_counts
+441873,בנים,boys,student_counts
+112441,מעורב,mixed,student_counts
+114108,בנים,boys,student_counts
+141465,בנים,boys,student_counts
+113878,בנים,boys,student_counts
+174615,בנים,boys,student_counts
+640920,בנים,boys,student_counts
+416107,בנות,girls,student_counts
+611129,מעורב,mixed,student_counts
+123026,בנים,boys,student_counts
+124081,מעורב,mixed,student_counts
+612689,בנים,boys,student_counts
+142026,בנות,girls,student_counts
+166215,בנות,girls,student_counts
+614032,מעורב,mixed,student_counts
 169664,לא ידוע,unknown,unknown
-168351,לא ידוע,unknown,unknown
-169649,לא ידוע,unknown,unknown
-174607,לא ידוע,unknown,unknown
+168351,בנות,girls,student_counts
+169649,בנים,boys,student_counts
+174607,מעורב,mixed,student_counts
 175331,לא ידוע,unknown,unknown
-444570,בנים,boys,institution_type
+444570,בנים,boys,student_counts
 640524,בנים,boys,institution_type
-144519,בנים,boys,institution_type
+144519,בנים,boys,student_counts
 544221,בנים,boys,institution_type
-141655,בנים,boys,institution_type
+141655,בנים,boys,student_counts
 226795,לא ידוע,unknown,unknown
-214692,לא ידוע,unknown,unknown
-124016,לא ידוע,unknown,unknown
-141986,בנים,boys,institution_type
-141960,בנים,boys,institution_type
-412155,לא ידוע,unknown,unknown
-470245,לא ידוע,unknown,unknown
-144253,בנים,boys,institution_type
-544510,בנים,boys,institution_type
-114041,לא ידוע,unknown,unknown
-514323,לא ידוע,unknown,unknown
-441931,לא ידוע,unknown,unknown
-141440,בנים,boys,institution_type
-184127,לא ידוע,unknown,unknown
-160408,בנים,boys,institution_type
-514026,לא ידוע,unknown,unknown
-442178,לא ידוע,unknown,unknown
-113555,לא ידוע,unknown,unknown
-441246,בנים,boys,institution_type
-540682,לא ידוע,unknown,unknown
-124073,לא ידוע,unknown,unknown
-288118,לא ידוע,unknown,unknown
-513994,לא ידוע,unknown,unknown
-544437,בנים,boys,institution_type
-442160,לא ידוע,unknown,unknown
+214692,מעורב,mixed,student_counts
+124016,בנות,girls,student_counts
+141986,בנים,boys,student_counts
+141960,בנים,boys,student_counts
+412155,בנים,boys,student_counts
+470245,בנות,girls,student_counts
+144253,בנים,boys,student_counts
+544510,בנים,boys,student_counts
+114041,בנים,boys,student_counts
+514323,בנים,boys,student_counts
+441931,בנים,boys,student_counts
+141440,בנים,boys,student_counts
+184127,בנים,boys,student_counts
+160408,בנים,boys,student_counts
+514026,בנים,boys,student_counts
+442178,מעורב,mixed,student_counts
+113555,בנים,boys,student_counts
+441246,בנים,boys,student_counts
+540682,בנות,girls,student_counts
+124073,בנים,boys,student_counts
+288118,בנים,boys,student_counts
+513994,בנים,boys,student_counts
+544437,בנים,boys,student_counts
+442160,בנים,boys,student_counts
 544452,בנים,boys,lineage
-144279,בנים,boys,institution_type
-141747,בנים,boys,institution_type
-414714,לא ידוע,unknown,unknown
-612077,לא ידוע,unknown,unknown
-441501,לא ידוע,unknown,unknown
-352708,לא ידוע,unknown,unknown
-346080,לא ידוע,unknown,unknown
-144121,בנים,boys,institution_type
-542043,לא ידוע,unknown,unknown
-144378,בנים,boys,institution_type
-515015,לא ידוע,unknown,unknown
-515239,לא ידוע,unknown,unknown
-131151,לא ידוע,unknown,unknown
-641266,לא ידוע,unknown,unknown
-191023,לא ידוע,unknown,unknown
-640326,לא ידוע,unknown,unknown
-541813,בנים,boys,institution_type
-340513,בנים,boys,institution_type
-240754,לא ידוע,unknown,unknown
+144279,בנים,boys,student_counts
+141747,בנים,boys,student_counts
+414714,מעורב,mixed,student_counts
+612077,מעורב,mixed,student_counts
+441501,בנים,boys,student_counts
+352708,מעורב,mixed,student_counts
+346080,בנים,boys,student_counts
+144121,בנים,boys,student_counts
+542043,בנים,boys,student_counts
+144378,בנים,boys,student_counts
+515015,בנים,boys,student_counts
+515239,בנים,boys,student_counts
+131151,בנים,boys,student_counts
+641266,בנים,boys,student_counts
+191023,בנים,boys,student_counts
+640326,מעורב,mixed,student_counts
+541813,בנים,boys,student_counts
+340513,בנים,boys,student_counts
+240754,מעורב,mixed,student_counts
 160663,בנים,boys,lineage
-239970,לא ידוע,unknown,unknown
-134619,לא ידוע,unknown,unknown
-441527,לא ידוע,unknown,unknown
-641134,לא ידוע,unknown,unknown
-199604,לא ידוע,unknown,unknown
+239970,בנים,boys,student_counts
+134619,בנות,girls,student_counts
+441527,בנות,girls,student_counts
+641134,בנים,boys,student_counts
+199604,בנים,boys,student_counts
 514497,לא ידוע,unknown,unknown
-338269,לא ידוע,unknown,unknown
-141077,לא ידוע,unknown,unknown
-362152,לא ידוע,unknown,unknown
-165779,לא ידוע,unknown,unknown
-244327,לא ידוע,unknown,unknown
-226514,לא ידוע,unknown,unknown
+338269,בנים,boys,student_counts
+141077,בנים,boys,student_counts
+362152,בנים,boys,student_counts
+165779,בנים,boys,student_counts
+244327,בנים,boys,student_counts
+226514,בנים,boys,student_counts
 174631,בנות,girls,lineage
-174649,לא ידוע,unknown,unknown
-112920,לא ידוע,unknown,unknown
+174649,בנות,girls,student_counts
+112920,בנים,boys,student_counts
 113050,לא ידוע,unknown,unknown
-614222,לא ידוע,unknown,unknown
-288092,לא ידוע,unknown,unknown
-110858,לא ידוע,unknown,unknown
-284034,לא ידוע,unknown,unknown
-284018,לא ידוע,unknown,unknown
-614107,לא ידוע,unknown,unknown
-514729,לא ידוע,unknown,unknown
+614222,בנים,boys,student_counts
+288092,בנים,boys,student_counts
+110858,בנים,boys,student_counts
+284034,מעורב,mixed,student_counts
+284018,בנים,boys,student_counts
+614107,בנים,boys,student_counts
+514729,בנות,girls,student_counts
 372235,לא ידוע,unknown,unknown
-160655,בנים,boys,institution_type
-641167,לא ידוע,unknown,unknown
-160333,לא ידוע,unknown,unknown
-112425,לא ידוע,unknown,unknown
-160226,לא ידוע,unknown,unknown
-440123,לא ידוע,unknown,unknown
+160655,בנים,boys,student_counts
+641167,בנים,boys,student_counts
+160333,מעורב,mixed,student_counts
+112425,בנים,boys,student_counts
+160226,בנות,girls,student_counts
+440123,בנים,boys,student_counts
 359877,לא ידוע,unknown,unknown
-542068,לא ידוע,unknown,unknown
-267708,לא ידוע,unknown,unknown
-110999,לא ידוע,unknown,unknown
-644419,לא ידוע,unknown,unknown
-346643,לא ידוע,unknown,unknown
-346106,לא ידוע,unknown,unknown
+542068,בנות,girls,student_counts
+267708,בנים,boys,student_counts
+110999,מעורב,mixed,student_counts
+644419,בנות,girls,student_counts
+346643,בנים,boys,student_counts
+346106,בנים,boys,student_counts
 440891,לא ידוע,unknown,unknown
-141671,בנים,boys,institution_type
-141697,בנים,boys,institution_type
+141671,בנים,boys,student_counts
+141697,בנים,boys,student_counts
 343939,לא ידוע,unknown,unknown
 437327,לא ידוע,unknown,unknown
-144402,בנים,boys,institution_type
-412007,לא ידוע,unknown,unknown
-360776,לא ידוע,unknown,unknown
+144402,בנים,boys,student_counts
+412007,בנות,girls,student_counts
+360776,בנים,boys,student_counts
 160267,בנות,girls,lineage
-460600,לא ידוע,unknown,unknown
-338780,לא ידוע,unknown,unknown
-338681,לא ידוע,unknown,unknown
-442228,לא ידוע,unknown,unknown
-441626,לא ידוע,unknown,unknown
-235846,לא ידוע,unknown,unknown
-430397,לא ידוע,unknown,unknown
-113894,לא ידוע,unknown,unknown
-362053,לא ידוע,unknown,unknown
-113845,לא ידוע,unknown,unknown
-165746,לא ידוע,unknown,unknown
-440750,בנים,boys,institution_type
-165993,לא ידוע,unknown,unknown
-640862,לא ידוע,unknown,unknown
-168344,לא ידוע,unknown,unknown
-514687,לא ידוע,unknown,unknown
-514679,לא ידוע,unknown,unknown
-174409,לא ידוע,unknown,unknown
-441402,בנים,boys,institution_type
-113688,לא ידוע,unknown,unknown
+460600,בנות,girls,student_counts
+338780,מעורב,mixed,student_counts
+338681,מעורב,mixed,student_counts
+442228,בנות,girls,student_counts
+441626,בנות,girls,student_counts
+235846,בנות,girls,student_counts
+430397,בנים,boys,student_counts
+113894,בנים,boys,student_counts
+362053,בנים,boys,student_counts
+113845,בנים,boys,student_counts
+165746,בנים,boys,student_counts
+440750,בנים,boys,student_counts
+165993,בנים,boys,student_counts
+640862,בנות,girls,student_counts
+168344,בנים,boys,student_counts
+514687,בנים,boys,student_counts
+514679,בנות,girls,student_counts
+174409,מעורב,mixed,student_counts
+441402,בנים,boys,student_counts
+113688,בנים,boys,student_counts
 430132,לא ידוע,unknown,unknown
-288142,לא ידוע,unknown,unknown
-113621,לא ידוע,unknown,unknown
-113662,לא ידוע,unknown,unknown
-440701,לא ידוע,unknown,unknown
-541664,בנים,boys,institution_type
-442103,לא ידוע,unknown,unknown
-460055,לא ידוע,unknown,unknown
-410704,לא ידוע,unknown,unknown
-142067,בנים,boys,institution_type
-346676,לא ידוע,unknown,unknown
-615278,לא ידוע,unknown,unknown
+288142,בנים,boys,student_counts
+113621,בנים,boys,student_counts
+113662,בנים,boys,student_counts
+440701,בנים,boys,student_counts
+541664,בנים,boys,student_counts
+442103,מעורב,mixed,student_counts
+460055,בנים,boys,student_counts
+410704,בנים,boys,student_counts
+142067,בנים,boys,student_counts
+346676,מעורב,mixed,student_counts
+615278,בנות,girls,student_counts
 615195,בנים,boys,lineage
-644401,בנים,boys,institution_type
-614685,לא ידוע,unknown,unknown
-359786,לא ידוע,unknown,unknown
-142661,לא ידוע,unknown,unknown
+644401,בנים,boys,student_counts
+614685,מעורב,mixed,student_counts
+359786,בנות,girls,student_counts
+142661,בנות,girls,student_counts
 141812,בנים,boys,lineage
 214593,בנים,boys,lineage
 514257,בנים,boys,lineage
-614677,לא ידוע,unknown,unknown
-183574,לא ידוע,unknown,unknown
+614677,מעורב,mixed,student_counts
+183574,מעורב,mixed,student_counts
 499723,לא ידוע,unknown,unknown
-111401,לא ידוע,unknown,unknown
+111401,מעורב,mixed,student_counts
 190413,בנות,girls,lineage
-511444,לא ידוע,unknown,unknown
-544213,בנים,boys,institution_type
-141598,לא ידוע,unknown,unknown
+511444,בנים,boys,student_counts
+544213,בנים,boys,student_counts
+141598,בנות,girls,student_counts
 511147,לא ידוע,unknown,unknown
-460337,לא ידוע,unknown,unknown
-430207,לא ידוע,unknown,unknown
-160218,לא ידוע,unknown,unknown
-113795,לא ידוע,unknown,unknown
-430181,לא ידוע,unknown,unknown
+460337,בנים,boys,student_counts
+430207,בנים,boys,student_counts
+160218,בנים,boys,student_counts
+113795,מעורב,mixed,student_counts
+430181,בנים,boys,student_counts
 515460,בנים,boys,lineage
 313494,מעורב,mixed,lineage
-412452,לא ידוע,unknown,unknown
-213041,לא ידוע,unknown,unknown
-460394,לא ידוע,unknown,unknown
-430280,לא ידוע,unknown,unknown
-430231,לא ידוע,unknown,unknown
-338251,לא ידוע,unknown,unknown
-237362,לא ידוע,unknown,unknown
-541714,בנים,boys,institution_type
-373191,לא ידוע,unknown,unknown
-660183,לא ידוע,unknown,unknown
-359042,לא ידוע,unknown,unknown
-514745,לא ידוע,unknown,unknown
-373175,לא ידוע,unknown,unknown
+412452,בנות,girls,student_counts
+213041,מעורב,mixed,student_counts
+460394,בנים,boys,student_counts
+430280,בנות,girls,student_counts
+430231,בנות,girls,student_counts
+338251,בנות,girls,student_counts
+237362,מעורב,mixed,student_counts
+541714,בנים,boys,student_counts
+373191,בנות,girls,student_counts
+660183,מעורב,mixed,student_counts
+359042,מעורב,mixed,student_counts
+514745,בנים,boys,student_counts
+373175,בנים,boys,student_counts
 430249,בנים,boys,lineage
-164681,לא ידוע,unknown,unknown
-112631,לא ידוע,unknown,unknown
-512251,לא ידוע,unknown,unknown
-413591,לא ידוע,unknown,unknown
-140616,בנים,boys,institution_type
-473215,לא ידוע,unknown,unknown
-530006,לא ידוע,unknown,unknown
-512335,לא ידוע,unknown,unknown
-442327,לא ידוע,unknown,unknown
-511345,לא ידוע,unknown,unknown
+164681,בנים,boys,student_counts
+112631,בנים,boys,student_counts
+512251,בנות,girls,student_counts
+413591,מעורב,mixed,student_counts
+140616,בנים,boys,student_counts
+473215,בנים,boys,student_counts
+530006,בנים,boys,student_counts
+512335,בנות,girls,student_counts
+442327,בנות,girls,student_counts
+511345,בנים,boys,student_counts
 416248,בנים,boys,lineage
-511410,לא ידוע,unknown,unknown
-360537,לא ידוע,unknown,unknown
-417154,לא ידוע,unknown,unknown
-615542,לא ידוע,unknown,unknown
+511410,בנים,boys,student_counts
+360537,בנים,boys,student_counts
+417154,בנים,boys,student_counts
+615542,בנים,boys,student_counts
 417147,בנים,boys,lineage
-455675,לא ידוע,unknown,unknown
-344796,לא ידוע,unknown,unknown
-660316,לא ידוע,unknown,unknown
+455675,בנים,boys,student_counts
+344796,בנים,boys,student_counts
+660316,בנים,boys,student_counts
 456475,בנים,boys,lineage
-346650,לא ידוע,unknown,unknown
-346940,לא ידוע,unknown,unknown
-214528,לא ידוע,unknown,unknown
-430009,לא ידוע,unknown,unknown
-410159,לא ידוע,unknown,unknown
-351023,לא ידוע,unknown,unknown
-357491,לא ידוע,unknown,unknown
-112698,לא ידוע,unknown,unknown
-430405,לא ידוע,unknown,unknown
-430116,לא ידוע,unknown,unknown
-513978,לא ידוע,unknown,unknown
-113423,לא ידוע,unknown,unknown
-113233,לא ידוע,unknown,unknown
-113605,לא ידוע,unknown,unknown
-613075,לא ידוע,unknown,unknown
-442707,לא ידוע,unknown,unknown
-541078,בנים,boys,institution_type
-124230,לא ידוע,unknown,unknown
-611665,לא ידוע,unknown,unknown
-361246,לא ידוע,unknown,unknown
-141226,בנים,boys,institution_type
-361386,לא ידוע,unknown,unknown
-338236,לא ידוע,unknown,unknown
-141184,בנים,boys,institution_type
-710418,לא ידוע,unknown,unknown
-338111,לא ידוע,unknown,unknown
+346650,בנות,girls,student_counts
+346940,בנים,boys,student_counts
+214528,בנים,boys,student_counts
+430009,בנות,girls,student_counts
+410159,בנים,boys,student_counts
+351023,בנים,boys,student_counts
+357491,בנים,boys,student_counts
+112698,בנים,boys,student_counts
+430405,בנות,girls,student_counts
+430116,בנים,boys,student_counts
+513978,בנים,boys,student_counts
+113423,בנות,girls,student_counts
+113233,בנים,boys,student_counts
+113605,בנים,boys,student_counts
+613075,מעורב,mixed,student_counts
+442707,בנים,boys,student_counts
+541078,בנים,boys,student_counts
+124230,בנים,boys,student_counts
+611665,בנים,boys,student_counts
+361246,בנות,girls,student_counts
+141226,בנים,boys,student_counts
+361386,בנים,boys,student_counts
+338236,מעורב,mixed,student_counts
+141184,בנים,boys,student_counts
+710418,בנים,boys,student_counts
+338111,בנים,boys,student_counts
 415687,בנים,boys,lineage
-141788,בנים,boys,institution_type
-331033,לא ידוע,unknown,unknown
-660241,לא ידוע,unknown,unknown
-541417,בנים,boys,institution_type
-362160,לא ידוע,unknown,unknown
-144345,בנים,boys,institution_type
-454330,לא ידוע,unknown,unknown
-511394,לא ידוע,unknown,unknown
-160184,בנים,boys,institution_type
-160515,בנים,boys,institution_type
-614131,לא ידוע,unknown,unknown
-163824,בנים,boys,institution_type
-455451,בנים,boys,institution_type
-499855,לא ידוע,unknown,unknown
-363143,לא ידוע,unknown,unknown
-363150,לא ידוע,unknown,unknown
-640847,בנים,boys,institution_type
-364786,לא ידוע,unknown,unknown
-176982,לא ידוע,unknown,unknown
+141788,בנים,boys,student_counts
+331033,בנים,boys,student_counts
+660241,בנים,boys,student_counts
+541417,בנים,boys,student_counts
+362160,בנים,boys,student_counts
+144345,בנים,boys,student_counts
+454330,בנות,girls,student_counts
+511394,בנים,boys,student_counts
+160184,בנים,boys,student_counts
+160515,בנים,boys,student_counts
+614131,מעורב,mixed,student_counts
+163824,בנים,boys,student_counts
+455451,בנים,boys,student_counts
+499855,בנים,boys,student_counts
+363143,בנים,boys,student_counts
+363150,בנים,boys,student_counts
+640847,בנים,boys,student_counts
+364786,בנים,boys,student_counts
+176982,בנים,boys,student_counts
 176057,בנות,girls,lineage
-544429,בנים,boys,institution_type
-544445,בנים,boys,institution_type
-177295,לא ידוע,unknown,unknown
-366898,לא ידוע,unknown,unknown
-366872,לא ידוע,unknown,unknown
+544429,בנים,boys,student_counts
+544445,בנים,boys,student_counts
+177295,בנות,girls,student_counts
+366898,בנים,boys,student_counts
+366872,בנים,boys,student_counts
 460170,בנים,boys,institution_type
-460287,בנים,boys,institution_type
-460204,לא ידוע,unknown,unknown
-460352,לא ידוע,unknown,unknown
-460295,לא ידוע,unknown,unknown
-190090,לא ידוע,unknown,unknown
-199927,לא ידוע,unknown,unknown
+460287,בנים,boys,student_counts
+460204,בנים,boys,student_counts
+460352,בנים,boys,student_counts
+460295,בנים,boys,student_counts
+190090,בנים,boys,student_counts
+199927,בנים,boys,student_counts
 560185,לא ידוע,unknown,unknown
-372912,לא ידוע,unknown,unknown
-560235,לא ידוע,unknown,unknown
-372920,לא ידוע,unknown,unknown
+372912,בנים,boys,student_counts
+560235,בנים,boys,student_counts
+372920,בנים,boys,student_counts
 521187,בנים,boys,lineage
-238535,לא ידוע,unknown,unknown
-441915,לא ידוע,unknown,unknown
-460618,לא ידוע,unknown,unknown
-560649,לא ידוע,unknown,unknown
-560672,לא ידוע,unknown,unknown
-112649,לא ידוע,unknown,unknown
-804237,בנים,boys,institution_type
-112417,לא ידוע,unknown,unknown
-430512,לא ידוע,unknown,unknown
-346072,בנים,boys,institution_type
-460683,לא ידוע,unknown,unknown
-384115,בנים,boys,institution_type
-346478,לא ידוע,unknown,unknown
+238535,בנים,boys,student_counts
+441915,בנים,boys,student_counts
+460618,בנים,boys,student_counts
+560649,בנות,girls,student_counts
+560672,בנים,boys,student_counts
+112649,בנים,boys,student_counts
+804237,בנים,boys,student_counts
+112417,מעורב,mixed,student_counts
+430512,בנים,boys,student_counts
+346072,בנים,boys,student_counts
+460683,בנות,girls,student_counts
+384115,בנים,boys,student_counts
+346478,בנים,boys,student_counts
 112771,בנים,boys,lineage
-234039,לא ידוע,unknown,unknown
-441675,בנים,boys,institution_type
-560367,לא ידוע,unknown,unknown
-560375,לא ידוע,unknown,unknown
+234039,בנים,boys,student_counts
+441675,בנים,boys,student_counts
+560367,בנים,boys,student_counts
+560375,בנים,boys,student_counts
 113209,בנים,boys,lineage
-440461,לא ידוע,unknown,unknown
-424978,לא ידוע,unknown,unknown
-560292,לא ידוע,unknown,unknown
-560284,בנים,boys,institution_type
-560243,לא ידוע,unknown,unknown
-613067,לא ידוע,unknown,unknown
-373159,לא ידוע,unknown,unknown
-412478,לא ידוע,unknown,unknown
-370825,לא ידוע,unknown,unknown
-372904,לא ידוע,unknown,unknown
-560144,לא ידוע,unknown,unknown
+440461,בנים,boys,student_counts
+424978,מעורב,mixed,student_counts
+560292,בנות,girls,student_counts
+560284,בנים,boys,student_counts
+560243,בנות,girls,student_counts
+613067,בנים,boys,student_counts
+373159,בנים,boys,student_counts
+412478,בנות,girls,student_counts
+370825,מעורב,mixed,student_counts
+372904,בנים,boys,student_counts
+560144,בנים,boys,student_counts
 190116,בנים,boys,lineage
-481960,לא ידוע,unknown,unknown
+481960,בנים,boys,student_counts
 124248,בנים,boys,lineage
-541797,לא ידוע,unknown,unknown
-499566,בנים,boys,institution_type
-499632,בנים,boys,institution_type
-244400,לא ידוע,unknown,unknown
-440669,לא ידוע,unknown,unknown
-135863,לא ידוע,unknown,unknown
-366856,לא ידוע,unknown,unknown
-442111,לא ידוע,unknown,unknown
-456848,לא ידוע,unknown,unknown
-519629,בנים,boys,institution_type
-499822,בנים,boys,institution_type
-499905,בנים,boys,institution_type
-413757,לא ידוע,unknown,unknown
-440776,בנים,boys,institution_type
-141259,בנים,boys,institution_type
-715359,לא ידוע,unknown,unknown
-141473,בנים,boys,institution_type
-331058,לא ידוע,unknown,unknown
-511311,לא ידוע,unknown,unknown
-560698,לא ידוע,unknown,unknown
-312462,לא ידוע,unknown,unknown
-641100,לא ידוע,unknown,unknown
+541797,בנים,boys,student_counts
+499566,בנים,boys,student_counts
+499632,בנים,boys,student_counts
+244400,בנות,girls,student_counts
+440669,בנות,girls,student_counts
+135863,בנים,boys,student_counts
+366856,בנות,girls,student_counts
+442111,בנות,girls,student_counts
+456848,בנות,girls,student_counts
+519629,בנים,boys,student_counts
+499822,בנים,boys,student_counts
+499905,בנים,boys,student_counts
+413757,בנים,boys,student_counts
+440776,בנים,boys,student_counts
+141259,בנים,boys,student_counts
+715359,בנות,girls,student_counts
+141473,בנים,boys,student_counts
+331058,בנים,boys,student_counts
+511311,בנות,girls,student_counts
+560698,בנים,boys,student_counts
+312462,בנות,girls,student_counts
+641100,בנים,boys,student_counts
 718833,מעורב,mixed,lineage
-141085,בנים,boys,institution_type
-720797,לא ידוע,unknown,unknown
-720987,בנים,boys,institution_type
-176149,לא ידוע,unknown,unknown
-724120,לא ידוע,unknown,unknown
-519686,לא ידוע,unknown,unknown
-726786,לא ידוע,unknown,unknown
-728980,בנים,boys,institution_type
-442756,לא ידוע,unknown,unknown
-416479,לא ידוע,unknown,unknown
-541359,בנים,boys,institution_type
-730556,לא ידוע,unknown,unknown
-372938,לא ידוע,unknown,unknown
-610451,לא ידוע,unknown,unknown
-541318,בנים,boys,institution_type
+141085,בנים,boys,student_counts
+720797,מעורב,mixed,student_counts
+720987,בנים,boys,student_counts
+176149,בנות,girls,student_counts
+724120,בנים,boys,student_counts
+519686,בנים,boys,student_counts
+726786,מעורב,mixed,student_counts
+728980,בנים,boys,student_counts
+442756,בנים,boys,student_counts
+416479,מעורב,mixed,student_counts
+541359,בנים,boys,student_counts
+730556,מעורב,mixed,student_counts
+372938,בנים,boys,student_counts
+610451,בנים,boys,student_counts
+541318,בנים,boys,student_counts
 514414,בנות,girls,lineage
-214445,לא ידוע,unknown,unknown
-540096,לא ידוע,unknown,unknown
-338079,לא ידוע,unknown,unknown
-113373,לא ידוע,unknown,unknown
-124065,לא ידוע,unknown,unknown
-729392,לא ידוע,unknown,unknown
+214445,בנים,boys,student_counts
+540096,בנים,boys,student_counts
+338079,בנות,girls,student_counts
+113373,בנים,boys,student_counts
+124065,בנים,boys,student_counts
+729392,בנים,boys,student_counts
 727586,לא ידוע,unknown,unknown
-724823,לא ידוע,unknown,unknown
-724815,לא ידוע,unknown,unknown
-724427,לא ידוע,unknown,unknown
-718205,לא ידוע,unknown,unknown
-511287,לא ידוע,unknown,unknown
-363234,לא ידוע,unknown,unknown
-360784,לא ידוע,unknown,unknown
-193599,לא ידוע,unknown,unknown
+724823,בנות,girls,student_counts
+724815,בנות,girls,student_counts
+724427,מעורב,mixed,student_counts
+718205,בנים,boys,student_counts
+511287,בנים,boys,student_counts
+363234,בנים,boys,student_counts
+360784,בנים,boys,student_counts
+193599,מעורב,mixed,student_counts
 358648,בנים,boys,lineage
-620096,לא ידוע,unknown,unknown
-338574,לא ידוע,unknown,unknown
-312405,לא ידוע,unknown,unknown
-312363,לא ידוע,unknown,unknown
-312785,לא ידוע,unknown,unknown
+620096,בנים,boys,student_counts
+338574,בנים,boys,student_counts
+312405,בנות,girls,student_counts
+312363,בנים,boys,student_counts
+312785,בנים,boys,student_counts
 111856,בנים,boys,lineage
-734418,לא ידוע,unknown,unknown
-226787,לא ידוע,unknown,unknown
-225300,לא ידוע,unknown,unknown
-724864,לא ידוע,unknown,unknown
-442269,לא ידוע,unknown,unknown
-189092,לא ידוע,unknown,unknown
-511089,לא ידוע,unknown,unknown
-144188,בנים,boys,institution_type
-875054,לא ידוע,unknown,unknown
-440222,לא ידוע,unknown,unknown
-541540,בנים,boys,institution_type
-373142,לא ידוע,unknown,unknown
-641241,לא ידוע,unknown,unknown
-160325,לא ידוע,unknown,unknown
-363796,לא ידוע,unknown,unknown
-715276,בנים,boys,institution_type
-141416,בנים,boys,institution_type
-519546,בנים,boys,institution_type
-718940,לא ידוע,unknown,unknown
-721928,בנים,boys,institution_type
-724732,לא ידוע,unknown,unknown
-441154,בנים,boys,institution_type
-522086,לא ידוע,unknown,unknown
-477570,לא ידוע,unknown,unknown
-728774,בנים,boys,institution_type
-728832,בנים,boys,institution_type
-729178,בנים,boys,institution_type
-729434,לא ידוע,unknown,unknown
-346502,לא ידוע,unknown,unknown
-731786,לא ידוע,unknown,unknown
-513663,לא ידוע,unknown,unknown
-440651,לא ידוע,unknown,unknown
+734418,מעורב,mixed,student_counts
+226787,בנות,girls,student_counts
+225300,מעורב,mixed,student_counts
+724864,בנות,girls,student_counts
+442269,בנות,girls,student_counts
+189092,בנות,girls,student_counts
+511089,בנים,boys,student_counts
+144188,בנים,boys,student_counts
+875054,מעורב,mixed,student_counts
+440222,בנים,boys,student_counts
+541540,בנים,boys,student_counts
+373142,בנות,girls,student_counts
+641241,בנים,boys,student_counts
+160325,בנות,girls,student_counts
+363796,בנות,girls,student_counts
+715276,בנים,boys,student_counts
+141416,בנים,boys,student_counts
+519546,בנים,boys,student_counts
+718940,מעורב,mixed,student_counts
+721928,בנים,boys,student_counts
+724732,בנות,girls,student_counts
+441154,בנים,boys,student_counts
+522086,בנים,boys,student_counts
+477570,בנים,boys,student_counts
+728774,בנים,boys,student_counts
+728832,בנים,boys,student_counts
+729178,בנים,boys,student_counts
+729434,בנים,boys,student_counts
+346502,בנים,boys,student_counts
+731786,בנים,boys,student_counts
+513663,בנות,girls,student_counts
+440651,בנים,boys,student_counts
 739060,בנים,boys,institution_type
-739029,בנים,boys,institution_type
-416537,לא ידוע,unknown,unknown
-456939,בנים,boys,institution_type
-742379,בנים,boys,institution_type
-442715,לא ידוע,unknown,unknown
-744201,לא ידוע,unknown,unknown
-454322,לא ידוע,unknown,unknown
-756379,לא ידוע,unknown,unknown
-755876,לא ידוע,unknown,unknown
-444711,בנים,boys,institution_type
-541623,בנים,boys,institution_type
-288126,לא ידוע,unknown,unknown
+739029,בנים,boys,student_counts
+416537,מעורב,mixed,student_counts
+456939,בנים,boys,student_counts
+742379,בנים,boys,student_counts
+442715,בנים,boys,student_counts
+744201,מעורב,mixed,student_counts
+454322,בנים,boys,student_counts
+756379,בנות,girls,student_counts
+755876,בנים,boys,student_counts
+444711,בנים,boys,student_counts
+541623,בנים,boys,student_counts
+288126,בנים,boys,student_counts
 758409,בנים,boys,lineage
-612101,לא ידוע,unknown,unknown
-112730,לא ידוע,unknown,unknown
-112847,לא ידוע,unknown,unknown
-742916,לא ידוע,unknown,unknown
-542019,לא ידוע,unknown,unknown
-440511,לא ידוע,unknown,unknown
-140996,בנים,boys,institution_type
-732198,לא ידוע,unknown,unknown
-721969,בנים,boys,institution_type
-540716,לא ידוע,unknown,unknown
-111013,לא ידוע,unknown,unknown
-613869,לא ידוע,unknown,unknown
-762096,לא ידוע,unknown,unknown
+612101,מעורב,mixed,student_counts
+112730,בנים,boys,student_counts
+112847,מעורב,mixed,student_counts
+742916,בנים,boys,student_counts
+542019,בנים,boys,student_counts
+440511,בנות,girls,student_counts
+140996,בנים,boys,student_counts
+732198,בנים,boys,student_counts
+721969,בנים,boys,student_counts
+540716,בנים,boys,student_counts
+111013,מעורב,mixed,student_counts
+613869,מעורב,mixed,student_counts
+762096,בנים,boys,student_counts
 514455,בנים,boys,lineage
-718932,בנים,boys,institution_type
-112458,לא ידוע,unknown,unknown
-733881,לא ידוע,unknown,unknown
-711648,לא ידוע,unknown,unknown
-734913,לא ידוע,unknown,unknown
-514802,לא ידוע,unknown,unknown
-514836,לא ידוע,unknown,unknown
-514216,לא ידוע,unknown,unknown
-795831,בנים,boys,institution_type
-560102,לא ידוע,unknown,unknown
-160077,לא ידוע,unknown,unknown
-560169,בנים,boys,institution_type
-560227,לא ידוע,unknown,unknown
-166488,בנים,boys,institution_type
-560250,לא ידוע,unknown,unknown
-560318,לא ידוע,unknown,unknown
-640854,לא ידוע,unknown,unknown
-544254,בנים,boys,institution_type
-560391,בנים,boys,institution_type
-144170,בנים,boys,institution_type
-560425,לא ידוע,unknown,unknown
-519702,בנים,boys,institution_type
-643601,לא ידוע,unknown,unknown
-747592,בנים,boys,institution_type
-560490,בנים,boys,institution_type
-176156,לא ידוע,unknown,unknown
-113316,לא ידוע,unknown,unknown
-511105,לא ידוע,unknown,unknown
-560565,לא ידוע,unknown,unknown
-544031,בנים,boys,institution_type
-184085,לא ידוע,unknown,unknown
-142323,לא ידוע,unknown,unknown
-142133,בנים,boys,institution_type
-189894,לא ידוע,unknown,unknown
-646612,לא ידוע,unknown,unknown
-373209,לא ידוע,unknown,unknown
-113712,לא ידוע,unknown,unknown
-368092,לא ידוע,unknown,unknown
-658880,בנים,boys,institution_type
-632232,לא ידוע,unknown,unknown
+718932,בנים,boys,student_counts
+112458,בנים,boys,student_counts
+733881,בנים,boys,student_counts
+711648,בנות,girls,student_counts
+734913,בנים,boys,student_counts
+514802,מעורב,mixed,student_counts
+514836,מעורב,mixed,student_counts
+514216,בנים,boys,student_counts
+795831,בנים,boys,student_counts
+560102,בנים,boys,student_counts
+160077,בנים,boys,student_counts
+560169,בנים,boys,student_counts
+560227,בנים,boys,student_counts
+166488,בנים,boys,student_counts
+560250,בנים,boys,student_counts
+560318,בנים,boys,student_counts
+640854,מעורב,mixed,student_counts
+544254,בנים,boys,student_counts
+560391,בנים,boys,student_counts
+144170,בנים,boys,student_counts
+560425,בנים,boys,student_counts
+519702,בנים,boys,student_counts
+643601,בנים,boys,student_counts
+747592,בנים,boys,student_counts
+560490,בנים,boys,student_counts
+176156,בנים,boys,student_counts
+113316,מעורב,mixed,student_counts
+511105,בנים,boys,student_counts
+560565,בנות,girls,student_counts
+544031,בנים,boys,student_counts
+184085,בנות,girls,student_counts
+142323,בנות,girls,student_counts
+142133,בנים,boys,student_counts
+189894,בנים,boys,student_counts
+646612,בנים,boys,student_counts
+373209,בנים,boys,student_counts
+113712,בנים,boys,student_counts
+368092,בנים,boys,student_counts
+658880,בנים,boys,student_counts
+632232,בנים,boys,student_counts
 631986,לא ידוע,unknown,unknown
-734855,בנים,boys,institution_type
+734855,בנים,boys,student_counts
 631317,בנים,boys,institution_type
-141937,בנים,boys,institution_type
-755439,בנים,boys,institution_type
+141937,בנים,boys,student_counts
+755439,בנים,boys,student_counts
 631432,לא ידוע,unknown,unknown
-662593,בנים,boys,institution_type
-662528,בנים,boys,institution_type
-361477,לא ידוע,unknown,unknown
-213173,לא ידוע,unknown,unknown
+662593,בנים,boys,student_counts
+662528,בנים,boys,student_counts
+361477,בנים,boys,student_counts
+213173,בנים,boys,student_counts
 664201,בנים,boys,institution_type
-541573,בנים,boys,institution_type
-756981,לא ידוע,unknown,unknown
-440008,לא ידוע,unknown,unknown
-757591,בנים,boys,institution_type
-476366,לא ידוע,unknown,unknown
+541573,בנים,boys,student_counts
+756981,בנים,boys,student_counts
+440008,בנים,boys,student_counts
+757591,בנים,boys,student_counts
+476366,בנות,girls,student_counts
 733857,בנים,boys,lineage
-715409,בנים,boys,institution_type
-758185,בנים,boys,institution_type
-719765,בנים,boys,institution_type
-722009,בנים,boys,institution_type
-344168,בנים,boys,institution_type
-731901,בנים,boys,institution_type
-136267,לא ידוע,unknown,unknown
-724377,בנים,boys,institution_type
-760728,לא ידוע,unknown,unknown
-729558,לא ידוע,unknown,unknown
-338558,לא ידוע,unknown,unknown
-727271,בנים,boys,institution_type
-761759,בנים,boys,institution_type
-728873,בנים,boys,institution_type
-728923,לא ידוע,unknown,unknown
-313593,לא ידוע,unknown,unknown
-182931,לא ידוע,unknown,unknown
-739078,בנים,boys,institution_type
+715409,בנים,boys,student_counts
+758185,בנים,boys,student_counts
+719765,בנים,boys,student_counts
+722009,בנים,boys,student_counts
+344168,בנים,boys,student_counts
+731901,בנים,boys,student_counts
+136267,בנים,boys,student_counts
+724377,בנים,boys,student_counts
+760728,מעורב,mixed,student_counts
+729558,בנות,girls,student_counts
+338558,בנים,boys,student_counts
+727271,בנים,boys,student_counts
+761759,בנים,boys,student_counts
+728873,בנים,boys,student_counts
+728923,בנים,boys,student_counts
+313593,בנים,boys,student_counts
+182931,בנים,boys,student_counts
+739078,בנים,boys,student_counts
 124222,בנים,boys,lineage
 741132,בנים,boys,lineage
-728865,בנים,boys,institution_type
-124206,לא ידוע,unknown,unknown
-728741,בנים,boys,institution_type
-613539,לא ידוע,unknown,unknown
-722074,לא ידוע,unknown,unknown
-342329,לא ידוע,unknown,unknown
+728865,בנים,boys,student_counts
+124206,בנות,girls,student_counts
+728741,בנים,boys,student_counts
+613539,בנים,boys,student_counts
+722074,בנות,girls,student_counts
+342329,בנים,boys,student_counts
 613364,בנים,boys,lineage
-721175,לא ידוע,unknown,unknown
-141267,בנים,boys,institution_type
-440636,לא ידוע,unknown,unknown
-747444,בנים,boys,institution_type
-440230,לא ידוע,unknown,unknown
+721175,בנות,girls,student_counts
+141267,בנים,boys,student_counts
+440636,בנים,boys,student_counts
+747444,בנים,boys,student_counts
+440230,בנים,boys,student_counts
 510370,בנים,boys,lineage
-676569,בנים,boys,institution_type
-747600,לא ידוע,unknown,unknown
+676569,בנים,boys,student_counts
+747600,בנים,boys,student_counts
 612721,בנות,girls,lineage
-346510,לא ידוע,unknown,unknown
+346510,בנים,boys,student_counts
 346742,בנים,boys,lineage
 675116,בנים,boys,institution_type
-673483,לא ידוע,unknown,unknown
-111310,לא ידוע,unknown,unknown
-511832,לא ידוע,unknown,unknown
-663021,לא ידוע,unknown,unknown
-359943,לא ידוע,unknown,unknown
-661793,לא ידוע,unknown,unknown
+673483,בנים,boys,student_counts
+111310,בנים,boys,student_counts
+511832,בנות,girls,student_counts
+663021,בנות,girls,student_counts
+359943,בנות,girls,student_counts
+661793,בנים,boys,student_counts
 754788,בנים,boys,lineage
-647677,לא ידוע,unknown,unknown
+647677,מעורב,mixed,student_counts
 647974,בנים,boys,institution_type
-756049,בנים,boys,institution_type
+756049,בנים,boys,student_counts
 361519,בנים,boys,lineage
-647073,לא ידוע,unknown,unknown
-645119,בנים,boys,institution_type
-112623,לא ידוע,unknown,unknown
-631481,לא ידוע,unknown,unknown
-643650,לא ידוע,unknown,unknown
-632448,לא ידוע,unknown,unknown
-761734,לא ידוע,unknown,unknown
-160127,בנים,boys,institution_type
-758102,לא ידוע,unknown,unknown
-758201,לא ידוע,unknown,unknown
-163923,לא ידוע,unknown,unknown
-513770,לא ידוע,unknown,unknown
+647073,בנים,boys,student_counts
+645119,בנים,boys,student_counts
+112623,בנים,boys,student_counts
+631481,בנות,girls,student_counts
+643650,בנות,girls,student_counts
+632448,בנים,boys,student_counts
+761734,בנות,girls,student_counts
+160127,בנים,boys,student_counts
+758102,בנות,girls,student_counts
+758201,בנים,boys,student_counts
+163923,מעורב,mixed,student_counts
+513770,בנים,boys,student_counts
 758342,בנים,boys,lineage
-640284,לא ידוע,unknown,unknown
-640268,לא ידוע,unknown,unknown
-411074,לא ידוע,unknown,unknown
-194480,לא ידוע,unknown,unknown
-373167,לא ידוע,unknown,unknown
-733899,לא ידוע,unknown,unknown
-733840,לא ידוע,unknown,unknown
-732750,לא ידוע,unknown,unknown
-312884,לא ידוע,unknown,unknown
-411512,לא ידוע,unknown,unknown
-460709,לא ידוע,unknown,unknown
-514430,לא ידוע,unknown,unknown
-520148,לא ידוע,unknown,unknown
-741041,לא ידוע,unknown,unknown
-513366,לא ידוע,unknown,unknown
-519918,בנים,boys,institution_type
-785451,לא ידוע,unknown,unknown
-499749,לא ידוע,unknown,unknown
-773044,לא ידוע,unknown,unknown
+640284,בנים,boys,student_counts
+640268,בנים,boys,student_counts
+411074,בנים,boys,student_counts
+194480,בנים,boys,student_counts
+373167,בנים,boys,student_counts
+733899,בנות,girls,student_counts
+733840,בנים,boys,student_counts
+732750,בנות,girls,student_counts
+312884,מעורב,mixed,student_counts
+411512,בנים,boys,student_counts
+460709,בנים,boys,student_counts
+514430,בנים,boys,student_counts
+520148,בנים,boys,student_counts
+741041,בנים,boys,student_counts
+513366,בנים,boys,student_counts
+519918,בנים,boys,student_counts
+785451,בנות,girls,student_counts
+499749,מעורב,mixed,student_counts
+773044,בנות,girls,student_counts
 646240,בנים,boys,lineage
 719005,בנות,girls,lineage
-344226,בנים,boys,institution_type
-416222,לא ידוע,unknown,unknown
-112904,לא ידוע,unknown,unknown
-240614,בנים,boys,institution_type
-361014,לא ידוע,unknown,unknown
+344226,בנים,boys,student_counts
+416222,מעורב,mixed,student_counts
+112904,בנים,boys,student_counts
+240614,בנים,boys,student_counts
+361014,בנים,boys,student_counts
 747477,בנים,boys,lineage
-657833,לא ידוע,unknown,unknown
+657833,בנים,boys,student_counts
 658534,בנות,girls,lineage
-238113,לא ידוע,unknown,unknown
-769620,בנים,boys,institution_type
-749770,בנים,boys,institution_type
-675645,לא ידוע,unknown,unknown
-662601,לא ידוע,unknown,unknown
-674747,לא ידוע,unknown,unknown
-661868,לא ידוע,unknown,unknown
-112763,לא ידוע,unknown,unknown
-673269,לא ידוע,unknown,unknown
-671032,לא ידוע,unknown,unknown
-522177,לא ידוע,unknown,unknown
+238113,מעורב,mixed,student_counts
+769620,בנים,boys,student_counts
+749770,בנים,boys,student_counts
+675645,בנות,girls,student_counts
+662601,מעורב,mixed,student_counts
+674747,בנים,boys,student_counts
+661868,בנות,girls,student_counts
+112763,בנים,boys,student_counts
+673269,מעורב,mixed,student_counts
+671032,בנות,girls,student_counts
+522177,בנות,girls,student_counts
 669721,בנים,boys,registry
 511402,בנות,girls,registry
 227108,בנים,boys,registry
 214031,בנות,girls,registry
 229617,בנים,boys,registry
-657361,לא ידוע,unknown,unknown
-769836,לא ידוע,unknown,unknown
+657361,מעורב,mixed,student_counts
+769836,בנות,girls,student_counts
 725572,בנים,boys,registry
 759001,בנים,boys,registry
-476796,לא ידוע,unknown,unknown
+476796,בנים,boys,student_counts
 514190,בנים,boys,registry
 514182,בנים,boys,registry
 809426,בנות,girls,registry
 799684,בנות,girls,registry
-799809,לא ידוע,unknown,unknown
+799809,בנות,girls,student_counts
 514224,בנים,boys,registry
 799981,בנים,boys,registry
 799221,בנות,girls,registry
 804476,בנים,boys,registry
-808584,בנים,boys,institution_type
-812065,בנים,boys,institution_type
-812107,בנים,boys,institution_type
+808584,בנים,boys,student_counts
+812065,בנים,boys,student_counts
+812107,בנים,boys,student_counts
 799890,בנות,girls,registry
 799916,בנים,boys,registry
 813014,לא ידוע,unknown,unknown
 814301,בנים,boys,registry
 815605,בנות,girls,registry
 812388,בנים,boys,registry
-812487,לא ידוע,unknown,unknown
-812495,לא ידוע,unknown,unknown
-812628,לא ידוע,unknown,unknown
+812487,בנות,girls,student_counts
+812495,בנים,boys,student_counts
+812628,בנות,girls,student_counts
 811232,בנים,boys,registry
 811281,בנות,girls,registry
 811687,לא ידוע,unknown,unknown
-811786,לא ידוע,unknown,unknown
-812057,בנים,boys,institution_type
+811786,בנים,boys,student_counts
+812057,בנים,boys,student_counts
 810168,בנים,boys,registry
-810176,בנים,boys,institution_type
-812982,לא ידוע,unknown,unknown
+810176,בנים,boys,student_counts
+812982,בנים,boys,student_counts
 810325,מעורב,mixed,registry
 810424,בנים,boys,registry
 810481,בנות,girls,registry
-810754,לא ידוע,unknown,unknown
+810754,בנים,boys,student_counts
 810101,בנים,boys,registry
-810994,לא ידוע,unknown,unknown
+810994,בנים,boys,student_counts
 810135,בנות,girls,registry
 810143,בנים,boys,registry
 113852,בנים,boys,registry
@@ -1248,7 +1248,7 @@
 676080,בנים,boys,registry
 675298,בנים,boys,registry
 675538,בנים,boys,registry
-676262,לא ידוע,unknown,unknown
+676262,מעורב,mixed,student_counts
 675504,לא ידוע,unknown,unknown
 675231,בנים,boys,registry
 675348,בנים,boys,registry
@@ -1678,7 +1678,7 @@
 514612,מעורב,mixed,registry
 112540,בנות,girls,registry
 757625,בנים,boys,registry
-757476,בנים,boys,institution_type
+757476,בנים,boys,student_counts
 512418,בנות,girls,registry
 512392,בנות,girls,registry
 642108,בנות,girls,registry
@@ -2025,7 +2025,7 @@
 514380,בנים,boys,registry
 761320,בנים,boys,registry
 761353,בנות,girls,registry
-761205,לא ידוע,unknown,unknown
+761205,בנות,girls,student_counts
 761221,בנות,girls,registry
 761312,בנים,boys,registry
 633909,מעורב,mixed,registry
@@ -2470,7 +2470,7 @@
 614248,בנים,boys,registry
 789180,בנים,boys,registry
 789222,בנות,girls,registry
-789248,לא ידוע,unknown,unknown
+789248,בנים,boys,student_counts
 789271,בנים,boys,registry
 786673,בנים,boys,registry
 785618,בנות,girls,registry
@@ -2501,7 +2501,7 @@
 613570,בנים,boys,registry
 789750,בנות,girls,registry
 789776,בנים,boys,registry
-789792,בנים,boys,institution_type
+789792,בנים,boys,student_counts
 789800,בנים,boys,registry
 789099,בנות,girls,registry
 786699,בנים,boys,registry
@@ -2532,7 +2532,7 @@
 794222,בנים,boys,registry
 794784,בנות,girls,registry
 794974,בנים,boys,registry
-789487,בנים,boys,institution_type
+789487,בנים,boys,student_counts
 789107,בנים,boys,registry
 789115,בנים,boys,registry
 789123,בנות,girls,registry
@@ -2593,12 +2593,12 @@
 331066,בנים,boys,registry
 338061,בנים,boys,registry
 613943,בנות,girls,registry
-799197,לא ידוע,unknown,unknown
+799197,בנים,boys,student_counts
 799205,בנות,girls,registry
 799213,בנות,girls,registry
 790550,בנות,girls,registry
 790568,בנים,boys,registry
-790741,לא ידוע,unknown,unknown
+790741,בנים,boys,student_counts
 791046,בנים,boys,registry
 797092,בנים,boys,registry
 799023,בנות,girls,registry
@@ -2615,42 +2615,42 @@
 312983,בנים,boys,registry
 312991,בנות,girls,registry
 613885,בנים,boys,registry
-810051,לא ידוע,unknown,unknown
+810051,בנות,girls,student_counts
 810077,מעורב,mixed,registry
 797845,בנות,girls,registry
 797852,בנים,boys,registry
 797514,בנים,boys,registry
 797597,בנות,girls,registry
 810028,בנות,girls,registry
-810036,בנים,boys,institution_type
+810036,בנים,boys,student_counts
 797233,בנות,girls,registry
-797282,בנים,boys,institution_type
+797282,בנים,boys,student_counts
 797290,בנות,girls,registry
 797506,בנים,boys,registry
 797001,מעורב,mixed,registry
-797019,לא ידוע,unknown,unknown
+797019,מעורב,mixed,student_counts
 797100,בנים,boys,registry
 797225,בנות,girls,registry
-812347,בנים,boys,institution_type
-810853,לא ידוע,unknown,unknown
-810986,לא ידוע,unknown,unknown
+812347,בנים,boys,student_counts
+810853,בנים,boys,student_counts
+810986,בנים,boys,student_counts
 799270,בנים,boys,registry
 799478,בנים,boys,registry
 799668,בנות,girls,registry
 798546,בנים,boys,registry
 798579,בנות,girls,registry
 812149,בנים,boys,registry
-812156,לא ידוע,unknown,unknown
+812156,מעורב,mixed,student_counts
 812164,בנים,boys,institution_type
-812180,לא ידוע,unknown,unknown
-812222,בנים,boys,institution_type
+812180,בנות,girls,student_counts
+812222,בנים,boys,student_counts
 798074,בנות,girls,registry
 798272,בנים,boys,registry
 798496,בנות,girls,registry
 798504,בנות,girls,registry
 797860,בנות,girls,registry
-797886,לא ידוע,unknown,unknown
-797902,לא ידוע,unknown,unknown
+797886,בנות,girls,student_counts
+797902,בנים,boys,student_counts
 798041,בנים,boys,registry
 798066,בנים,boys,registry
 313700,מעורב,mixed,registry
@@ -2660,24 +2660,24 @@
 819029,לא ידוע,unknown,unknown
 613778,מעורב,mixed,registry
 313551,בנות,girls,registry
-813477,לא ידוע,unknown,unknown
+813477,בנים,boys,student_counts
 814293,בנות,girls,registry
 820696,לא ידוע,unknown,unknown
 820803,לא ידוע,unknown,unknown
-815688,לא ידוע,unknown,unknown
+815688,בנים,boys,student_counts
 817726,לא ידוע,unknown,unknown
-817734,לא ידוע,unknown,unknown
-818013,לא ידוע,unknown,unknown
-812743,לא ידוע,unknown,unknown
+817734,בנים,boys,student_counts
+818013,בנים,boys,student_counts
+812743,בנים,boys,student_counts
 812859,בנות,girls,registry
-819458,לא ידוע,unknown,unknown
+819458,בנים,boys,student_counts
 819888,לא ידוע,unknown,unknown
 813303,בנים,boys,registry
 813345,בנות,girls,registry
-813444,לא ידוע,unknown,unknown
-813451,לא ידוע,unknown,unknown
+813444,בנות,girls,student_counts
+813451,בנים,boys,student_counts
 810127,בנים,boys,registry
 110023,בנות,girls,registry
 110866,בנות,girls,registry
-819938,לא ידוע,unknown,unknown
+819938,בנים,boys,student_counts
 110932,בנים,boys,registry
