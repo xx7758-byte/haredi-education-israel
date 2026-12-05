@@ -12,6 +12,7 @@ Researchers, journalists and policy analysts who need an exact figure on Haredi 
 - `students_by_grade.csv` (in `students_by_grade.zip`): students and classes by grade and class type.
 - `teachers.csv` (in `teachers_and_budget.zip`): teaching staff by gender and stage.
 - `budget_hours.csv`, `budget_payments.csv` (in `teachers_and_budget.zip`): budget allocations (from 2014).
+- `school_staff_budget.csv` (in `school_staff_budget.zip`): teaching staff, classes and recorded budget by school and year, with derived ratios (added in v5). Variables in `codebook_school_staff_budget.csv`.
 - `symbol_changes_schools.csv`: candidate and verified links between institution symbols.
 - `school_gender.csv`: school gender (boys, girls, mixed) from the Ministry institutions registry.
 - `students_by_gender.csv`: number of boys and girls in each school in each year, 2004/05 to 2026/27, from the Ministry Mabat Rachav system.
@@ -35,6 +36,15 @@ Researchers, journalists and policy analysts who need an exact figure on Haredi 
 
 ## Share of schools and share of students
 Two researchers can reach different figures on the same question because one counts schools and the other counts students, or because one divides by all students and the other by boys' primary students only. Every key fact here therefore states year, gender, level, the share of schools and the share of students. Example for 2025/26: exempt institutions enrol 42.4% of primary students in boys' schools, 20.8% of all Haredi primary students, and 14.8% of all students in Haredi schools.
+
+## Teaching staff, classes and budget by school (added in v5)
+`school_staff_budget.csv`: one row per active Haredi school and school year (32,992 rows), built from the panel and from `teachers.csv`, `budget_hours.csv` and `budget_payments.csv`. Each row has students, classes, students per class, teaching staff, students per staff member, the budget components and the total recorded budget.
+
+Notes for users:
+- Teaching staff is a headcount of ID numbers, not full-time equivalents. In the Ministry export the institution total is repeated on every gender and stage row of `teachers.csv`, so the gender and stage split there is not a real breakdown. `school_staff_budget.csv` keeps one value per school and year.
+- The Ministry reports teaching staff only for recognised unofficial and official (state Haredi) schools. Exempt and unique cultural schools have no teaching staff data.
+- Budget data cover 2013/14 to 2024/25. Amounts are nominal ILS. `other_payments_ils` equals the sum of the payment groups in `budget_payments.csv`, so the total is teaching hours cost plus standard hours cost plus other payments.
+- In school networks (Independent Education, Maayan HaChinuch HaTorani) part of the funding is paid to the network and is not recorded at school level. Budget per student should therefore not be compared between network schools and other schools, or between groups whose share of network schools differs.
 
 ## Limitations
 - The data cover institutions that report to the Ministry of Education.
