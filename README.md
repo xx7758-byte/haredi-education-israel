@@ -12,5 +12,7 @@ Full institution-level dataset and code / המאגר המלא והקוד: https:
 
 How to cite / איך לצטט: Erlanger, C. (2026). Haredi education in Israel at the institution level, 2005-2027: an administrative panel dataset [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24570945
 
+Data descriptor (preprint, not yet peer reviewed) / המאמר שמתאר את המאגר (פריפרינט, לפני שיפוט עמיתים): Erlanger, C. (2026). An institution-level panel dataset of Haredi education in Israel from 2005 to 2027 [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-11911715/v1
+
 Raw data: Israel Ministry of Education. Licence: CC BY 4.0.
 נתוני הגלם: משרד החינוך. רישיון: CC BY 4.0.
