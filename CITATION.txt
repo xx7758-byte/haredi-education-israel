@@ -6,8 +6,8 @@ Erlanger, C. (2026). Haredi education in Israel at the institution level, 2005-2
 
 Concept DOI (always the latest version / תמיד הגרסה האחרונה): https://doi.org/10.5281/zenodo.24570945
 
-Data descriptor (preprint, not yet peer reviewed)
+Data descriptor
 Erlanger, C. (2026). An institution-level panel dataset of Haredi education in Israel from 2005 to 2027 [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-11911715/v1
 
-המאמר שמתאר את המאגר (פריפרינט, לפני שיפוט עמיתים)
+המאמר שמתאר את המאגר
 ארלנגר, ח' (2026). An institution-level panel dataset of Haredi education in Israel from 2005 to 2027 [פריפרינט]. Research Square. https://doi.org/10.21203/rs.3.rs-11911715/v1
